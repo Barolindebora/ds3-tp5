@@ -1,0 +1,22 @@
+venv/
+env/
+entorno_virtual/
+*/__pycache__/
+*.py[cod]
+
+# Base de datos local
+*.sqlite3
+
+# Configuración sensible
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración del IDE
+.idea/
+.vscode/
+
+# Archivos de migraciones (opcional)
+*/migrations/__pycache__/
